@@ -1,0 +1,1 @@
+SISPEKA (Sistem Penilaian Karyawan) merupakan aplikasi penilaian kinerja karyawan menggunakan metode Technique for Order Preference by Similarity to Ideal Solution (TOPSIS). Penilaian mengguanakan parameter yang ditentukan sendiri oleh User.
